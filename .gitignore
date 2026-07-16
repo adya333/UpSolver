@@ -1,0 +1,9 @@
+# IntelliJ / VS Code
+.idea/
+.vscode/
+
+# React
+upsolver-frontend/node_modules/
+
+
+
